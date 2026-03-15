@@ -40,7 +40,6 @@
 | | |
 |---|---|
 | 🪪 **Name** | Mathiam Mbow |
-| 💼 **Role** | CRM Manager · Growth Hacker · Data Analyst |
 | 📍 **Location** | Dakar, Senegal |
 | 🛠️ **Stack** | Python · SQL · AWS · Django · JS |
 | 🎯 **Focus** | Data → Insight → Growth → Repeat |
