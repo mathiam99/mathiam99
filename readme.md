@@ -1,10 +1,10 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=19,20,21,22,23&height=240&section=header&text=Mathiam%20Mbow&fontSize=58&fontColor=ffffff&fontAlignY=44&desc=Data%20Analyst%20%E2%80%A2%20Growth%20Marketer%20%E2%80%A2%20CRM%20Manager&descAlignY=64&descColor=fde68a&animation=fadeIn)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=19,20,21,22,23&height=240&section=header&text=Mathiam%20Mbow&fontSize=58&fontColor=ffffff&fontAlignY=44&animation=fadeIn)
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=700&size=17&pause=1200&color=F59E0B&center=true&vCenter=true&width=520&lines=CRM+Manager+%26+Growth+Hacker;Data+Analyst;Full-Stack+Web+Developer;Python+%C2%B7+SQL+%C2%B7+AWS+%C2%B7+Django" />
+<img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=700&size=17&pause=1200&color=F59E0B&center=true&vCenter=true&width=520&lines=Data+Analyst;Python+%C2%B7+SQL+%C2%B7+AWS+%C2%B7+Django" />
 
 <br/><br/>
 
@@ -48,20 +48,6 @@
 </div>
 
 <br/>
-
-<div align="center">
-
-🗄️ &nbsp; Segmenting customers with **AWS Athena** for hyper-targeted CRM campaigns
-
-💬 &nbsp; Driving retention via **WhatsApp × Connectly AI** strategies
-
-⚙️ &nbsp; Automated real-time reporting pipelines with **Python**
-
-🛒 &nbsp; Shipped a live e-commerce platform → **[echonoirmagazine.com](https://echonoirmagazine.com/)**
-
-</div>
-
----
 
 ## 🛠️ Tech Stack
 
