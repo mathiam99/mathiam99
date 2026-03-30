@@ -90,15 +90,12 @@
 
 ## 🏅 Certifications
 
-<div align="center">
-
-| 🎓 | 🎓 | 🎓 |
-|:---:|:---:|:---:|
-| ![IBM](https://img.shields.io/badge/IBM-052FAD?style=for-the-badge&logo=ibm&logoColor=white) | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900) | ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white) |
-| **Data Fundamentals** | **Cloud Quest** | **Digital Marketing** |
-| IBM SkillsBuild · Verified | Cloud Practitioner · AWS | HubSpot Academy · Certified |
-
-</div>
+| 🎓 Certification | 🏢 Issuer | 📅 Date |
+|:---|:---|:---|
+| ![Google](https://img.shields.io/badge/Google_Analytics-4285F4?style=flat-square&logo=google&logoColor=white) **Google Analytics Certification** | Google Digital Academy (Skillshop) | Mar 2026 · Expires Mar 2027 |
+| ![IBM](https://img.shields.io/badge/IBM_Data_Fundamentals-052FAD?style=flat-square&logo=ibm&logoColor=white) **Data Fundamentals** | IBM SkillsBuild | Mar 2026 |
+| ![Databricks](https://img.shields.io/badge/SQL_Analytics-FF3621?style=flat-square&logo=databricks&logoColor=white) **SQL Analytics on Databricks** | Databricks | Mar 2026 |
+| ![AWS](https://img.shields.io/badge/AWS_Cloud_Quest-232F3E?style=flat-square&logo=amazon-aws&logoColor=FF9900) **AWS Cloud Quest: Cloud Practitioner** | Amazon Web Services | Mar 2026 |
 
 ---
 
